@@ -1,0 +1,6 @@
+{
+  "name": "SIGIL - Digital Copyright Registry",
+  "description": "Nền tảng đăng ký, đóng dấu vân tay SHA-256, Perceptual Hash, IPTC/XMP và chứng minh quyền sở hữu tác phẩm số công khai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

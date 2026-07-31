@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #07090e;
+    color: #f1f5f9;
+  }
+  
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Montserrat', 'Be Vietnam Pro', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .font-serif-cert {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.bold-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+}
+
+.bold-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #ef4444;
+  font-weight: 700;
+}
+
+.saigonpaint-paper {
+  background-color: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+.saigonpaint-border-gold {
+  border: 2px solid #D4AF37;
+}
+
+.saigonpaint-header-gradient {
+  background: linear-gradient(135deg, #0f2c59 0%, #1e3a8a 50%, #b91c1c 100%);
+}
+
